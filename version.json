@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0.412",
-  "title": "Bản cập nhật DKTool Pro v1.0.0.412",
-  "release_notes": "- Nâng cấp và đồng bộ xử lý công thức toán học trong bảng biểu cho các tính năng AI.\n- Tối ưu trình cài đặt và nâng cao độ ổn định khi khởi động cùng Microsoft Word.\n- Cải thiện hiệu năng và khắc phục một số lỗi nhỏ từ phiên bản trước.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.0.412/DKTool_Setup_v1.0.0.412.msi"
+  "version": "1.0.0.416",
+  "title": "Bản cập nhật DKTool Pro v1.0.0.416",
+  "release_notes": "- Nâng cấp giao diện theo dõi tiến trình chuyển đổi PDF/Ảnh sang Word trực quan, mượt mà hơn.\n- Tối ưu bố cục hộp thoại xem trước và chỉnh khung hình vẽ gọn gàng hơn.\n- Tối ưu cơ chế chuyển đổi dự phòng thông minh và độ ổn định tổng thể.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.0.416/DKTool_Setup_v1.0.0.416.msi"
 }
