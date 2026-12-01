@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0.425",
-  "title": "Bản cập nhật DKTool Pro v1.0.0.425",
-  "release_notes": "- Nâng cấp giao diện theo dõi tiến trình chuyển đổi PDF/Ảnh sang Word trực quan, mượt mà hơn.\n- Tối ưu bố cục hộp thoại xem trước và chỉnh khung hình vẽ gọn gàng hơn.\n- Tối ưu cơ chế chuyển đổi dự phòng thông minh và độ ổn định tổng thể.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.0.425/DKTool_Setup_v1.0.0.425.msi"
+  "version": "1.0.426.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.426.0",
+  "release_notes": "- Nâng cấp chuẩn đánh số phiên bản (1.0.426.0) giúp Windows Installer tự động gỡ sạch các phiên bản cũ khi cập nhật, không còn bị trùng 2 bản trong Programs and Features.\n- Tự động căn giữa theo chiều dọc cho bảng đáp án trắc nghiệm khi trộn đề, khắc phục lệch dòng phân số MathType.\n- Tự động căn chuẩn khổ giấy A4 (lề trái 2.0cm; trên, dưới, phải 1.5cm), khung tiêu đề vừa vặn không tràn lề và đồng bộ font Times New Roman cỡ 13.\n- Hỗ trợ trộn đề ngay trên tài liệu Word mới chưa lưu và tự động thông báo cập nhật khi mở Word.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.426.0/DKTool_Setup_v1.0.426.0.msi"
 }
