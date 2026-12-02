@@ -1,6 +1,6 @@
 {
-  "version": "1.0.426.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.426.0",
-  "release_notes": "- Nâng cấp chuẩn đánh số phiên bản (1.0.426.0) giúp Windows Installer tự động gỡ sạch các phiên bản cũ khi cập nhật, không còn bị trùng 2 bản trong Programs and Features.\n- Tự động căn giữa theo chiều dọc cho bảng đáp án trắc nghiệm khi trộn đề, khắc phục lệch dòng phân số MathType.\n- Tự động căn chuẩn khổ giấy A4 (lề trái 2.0cm; trên, dưới, phải 1.5cm), khung tiêu đề vừa vặn không tràn lề và đồng bộ font Times New Roman cỡ 13.\n- Hỗ trợ trộn đề ngay trên tài liệu Word mới chưa lưu và tự động thông báo cập nhật khi mở Word.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.426.0/DKTool_Setup_v1.0.426.0.msi"
+  "version": "1.0.427.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.427.0",
+  "release_notes": "- Nâng cấp tăng tốc độ chuyển LaTeX sang MathType gấp 15-20 lần cho tài liệu dạng Bảng / Giáo án bằng cơ chế xử lý theo Lô (Batch) ngay trong ô bảng, kèm tự động vét công thức sót.\n- Tối ưu chống đơ treo trên laptop: dọn bộ nhớ Undo định kỳ, nghỉ vi mô nhả Clipboard, tự động đóng popup lỗi Clipboard của MathType và sửa lỗi trượt con trỏ khi gặp công thức lỗi.\n- Đồng bộ chuẩn đánh số phiên bản (1.0.427.0) giúp Windows tự động gỡ bản cũ khi nâng cấp.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.427.0/DKTool_Setup_v1.0.427.0.msi"
 }
