@@ -1,6 +1,6 @@
 {
-  "version": "1.0.430.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.430.0",
+  "version": "1.0.432.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.432.0",
   "release_notes": "- Tăng tốc gấp 20-50 lần khâu phân tích cấu trúc & bảng biểu khi chuyển LaTeX sang MathType (loại bỏ hàng nghìn lệnh Word.Find/COM gây nhấp nháy chuột và đứng hình trên laptop).\n- Xử lý lô ~15 công thức/lần ngay trong ô bảng, kèm Watchdog chống treo MathType.exe, tự đóng popup ẩn và tự động chuyển sang Word Equation nếu Macro MathType bị khóa.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.430.0/DKTool_Setup_v1.0.430.0.msi"
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.432.0/DKTool_Setup_v1.0.432.0.msi"
 }
