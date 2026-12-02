@@ -1,6 +1,6 @@
 {
-  "version": "1.0.428.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.428.0",
-  "release_notes": "- Tự động nhận diện và đóng hộp thoại 'Convert Equation to Office Math' của Word khi chuyển đổi các tài liệu có công thức Equation Editor 3.0 cũ, giúp không bị khựng hay đơ giữa chừng.\n- Nâng cấp tăng tốc độ chuyển LaTeX sang MathType gấp 15-20 lần cho tài liệu dạng Bảng / Giáo án bằng cơ chế xử lý theo Lô (Batch) ngay trong ô bảng, kèm tự động vét công thức sót.\n- Tối ưu chống đơ treo trên laptop: dọn bộ nhớ Undo định kỳ, nghỉ vi mô nhả Clipboard, tự động đóng popup lỗi Clipboard của MathType.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.428.0/DKTool_Setup_v1.0.428.0.msi"
+  "version": "1.0.430.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.430.0",
+  "release_notes": "- Tăng tốc gấp 20-50 lần khâu phân tích cấu trúc & bảng biểu khi chuyển LaTeX sang MathType (loại bỏ hàng nghìn lệnh Word.Find/COM gây nhấp nháy chuột và đứng hình trên laptop).\n- Xử lý lô ~15 công thức/lần ngay trong ô bảng, kèm Watchdog chống treo MathType.exe, tự đóng popup ẩn và tự động chuyển sang Word Equation nếu Macro MathType bị khóa.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.430.0/DKTool_Setup_v1.0.430.0.msi"
 }
