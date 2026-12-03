@@ -1,6 +1,6 @@
 {
-  "version": "1.0.440.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.440.0",
-  "release_notes": "- Khắc phục các lỗi hiển thị và định dạng khi chuyển LaTeX sang MathType.\n- Mở rộng nền xám tràn khung, phóng to hình vẽ khi cắt ảnh PDF sang Word và bổ sung nút Cắt lại ảnh trực tiếp.\n- Kiểm tra bản cập nhật mới nhanh và ổn định hơn.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.440.0/DKTool_Setup_v1.0.440.0.msi"
+  "version": "1.0.441.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.441.0",
+  "release_notes": "- Nâng cấp giao diện Quét đề AI OCR tự co giãn chuẩn trên màn hình nhỏ và mọi mức DPI.\n- Khắc phục lỗi chuyển công thức chứa văn bản bị thiếu $ mở hoặc thiếu } đóng.\n- Cải thiện Chia cột đáp án: tự nhận diện độ rộng công thức MathType và chia lại bảng ngay trong 1 lần bấm.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.441.0/DKTool_Setup_v1.0.441.0.msi"
 }
