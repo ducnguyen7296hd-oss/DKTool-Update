@@ -1,6 +1,6 @@
 {
-  "version": "1.0.453.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.453.0",
-  "release_notes": "- Nâng cấp chuyển LaTeX sang MathType: tự động nhận diện lỗi ký tự '\\' (như .\\a), $\\b), \\\\c)) để tách dòng chuẩn xác các ý a), b), c), d) ở Phần II và làm sạch dấu '\\' gõ thừa trước tên đoạn thẳng (\\AB -> AB).\n- Nâng cấp vẽ hình Typst (Vector SVG) mặc định đầy đủ màu sắc & bối cảnh thực tế sống động giống hệt bản Web, chỉnh sửa trực tiếp từng đối tượng trên Canvas và chèn thẳng vào Word.\n- Tối ưu luồng tiền xử lý PDF sang Word, chuẩn hóa font Times New Roman cỡ 13 và tự chia cột đáp án.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.453.0/DKTool_Setup_v1.0.453.0.msi"
+  "version": "1.0.454.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.454.0",
+  "release_notes": "- Khắc phục lỗi các đáp án A, B, C, D bị dồn chung 1 dòng sau khi chuẩn hóa ChatGPT/Gemini và nâng cấp Chia cột Đáp Án TN tự động tách & chia bảng 4 cột / 2 cột ngay trên các dòng đáp án bị dồn.\n- Tối ưu tính năng Xuống Dòng Đáp Án theo thuật toán tuyến tính O(N) lọc trước trong RAM, khóa phân trang ngầm và bổ sung bảng tiến trình chống đơ Word trên tài liệu dài.\n- Tự động nhận diện lỗi ký tự '\\' (.\\a), $\\b), \\\\c)) để tách dòng chuẩn xác các ý a), b), c), d) ở Phần II.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.454.0/DKTool_Setup_v1.0.454.0.msi"
 }
