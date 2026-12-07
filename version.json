@@ -1,6 +1,6 @@
 {
-  "version": "1.0.452.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.452.0",
-  "release_notes": "- Nâng cấp vẽ hình Typst (Vector SVG) mặc định đầy đủ màu sắc & bối cảnh thực tế sống động giống hệt bản Web, chỉnh sửa trực tiếp từng đối tượng trên Canvas và chèn thẳng vào Word.\n- Tối ưu luồng tiền xử lý PDF sang Word và Chia cột đáp án chống đơ Word trên tài liệu nhiều trang.\n- Bổ sung nhịp nghỉ 2 giây ổn định Word sau khi chuyển công thức, chuẩn hóa font Times New Roman cỡ 13 và tự chia cột đáp án.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.452.0/DKTool_Setup_v1.0.452.0.msi"
+  "version": "1.0.453.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.453.0",
+  "release_notes": "- Nâng cấp chuyển LaTeX sang MathType: tự động nhận diện lỗi ký tự '\\' (như .\\a), $\\b), \\\\c)) để tách dòng chuẩn xác các ý a), b), c), d) ở Phần II và làm sạch dấu '\\' gõ thừa trước tên đoạn thẳng (\\AB -> AB).\n- Nâng cấp vẽ hình Typst (Vector SVG) mặc định đầy đủ màu sắc & bối cảnh thực tế sống động giống hệt bản Web, chỉnh sửa trực tiếp từng đối tượng trên Canvas và chèn thẳng vào Word.\n- Tối ưu luồng tiền xử lý PDF sang Word, chuẩn hóa font Times New Roman cỡ 13 và tự chia cột đáp án.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.453.0/DKTool_Setup_v1.0.453.0.msi"
 }
