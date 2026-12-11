@@ -1,6 +1,6 @@
 {
-  "version": "1.0.457.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.457.0",
-  "release_notes": "- Nâng cấp hệ thống xác thực bản quyền tốc độ cao trực tiếp trên máy chủ VPS (ký số bảo mật RSA-2048).\n- Đồng bộ kích hoạt tự động 2 chiều giữa DKTool Word và phần mềm Học Liệu Số AI Desktop trên cùng máy tính (tặng kèm miễn phí Học Liệu Số AI Desktop cho khách hàng DKTool).\n- Tự động mở khóa thanh công cụ ngay lập tức sau khi Admin duyệt mà không cần khởi động lại Microsoft Word.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.457.0/DKTool_Setup_v1.0.457.0.msi"
+  "version": "1.0.459.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.459.0",
+  "release_notes": "- Nâng cấp tính năng chuyển MathType sang LaTeX siêu tốc hỗ trợ cả vùng bôi đen lẫn toàn tài liệu và Header/Footer, chuẩn hóa ${...}$).\n- Nâng cấp tính năng chuyển Equation sang MathType siêu tốc.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.459.0/DKTool_Setup_v1.0.459.0.msi"
 }
