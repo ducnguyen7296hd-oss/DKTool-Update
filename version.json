@@ -1,6 +1,6 @@
 {
-  "version": "1.0.459.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.459.0",
-  "release_notes": "- Nâng cấp tính năng chuyển MathType sang LaTeX siêu tốc hỗ trợ cả vùng bôi đen lẫn toàn tài liệu và Header/Footer, chuẩn hóa ${...}$).\n- Nâng cấp tính năng chuyển Equation sang MathType siêu tốc.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.459.0/DKTool_Setup_v1.0.459.0.msi"
+  "version": "1.0.499.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.499.0",
+  "release_notes": "- Cố định điểm neo đầu mút khi vẽ đoạn/đường thẳng/tia nối qua điểm A và tâm O hoặc đỉnh hình 2D/3D (không bị trượt tách khi kéo, tự động chạy theo khi di chuyển hoặc xoay 2D/3D).\n- Gộp mục Chế độ nét vẽ (Viết tay, Tự kẻ thẳng, Tự thành hình) và thanh kéo nhanh Cỡ nét bút (1–16 px) vào chung tab Viết / Tẩy cho gọn.\n- Bổ sung nút Tạo mới trên thanh công cụ trên và ưu tiên mặc định \"Tất cả nối dài 1 trang\" khi nạp đề .docx.\n- Nâng cấp kích thước ô tích Đúng/Sai lớn rõ hơn (vòng tròn 22px cho mẫu Bo góc, ô vuông 21px cho Booktabs).\n- Ẩn khung nét đứt khi chọn hoặc xoay khối hình 3D 360°.\n- Tăng tốc mạnh biên dịch KaTeX Ex-Test (cache công thức, giữ ấm Edge Headless, chụp ghép dải 2x LockBits) và phóng to/thu nhỏ LiveBoard mượt không hiện bảng chờ.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.499.0/DKTool_Setup_v1.0.499.0.msi"
 }
