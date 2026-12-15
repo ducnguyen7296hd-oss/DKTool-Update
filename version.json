@@ -1,6 +1,6 @@
 {
-  "version": "1.0.504.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.504.0",
-  "release_notes": "- Sửa triệt để lỗi đơ và không tải được file PDF trên LiveBoard trong môi trường Word VSTO: tự động nạp trước native pdfium.dll theo đường dẫn CodeBase thật khi VSTO bật ShadowCopy, đọc file an toàn không xung đột khóa đọc/ghi, tắt timer hover trước khi mở hộp thoại chọn file và hiển thị trạng thái đang mở PDF mượt mà.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.504.0/DKTool_Setup_v1.0.504.0.msi"
+  "version": "1.0.505.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.505.0",
+  "release_notes": "- Nâng cấp khung PDF Chia 2 màn thành bảng tương tác đầy đủ: viết bút bi/bút máy/bút dạ/phấn, highlight, tẩy, vẽ hình 2D/3D, thước/ê-ke/compa, dán ảnh/BBT & Undo/Redo trực tiếp trên từng trang PDF; tự nhận diện khung đang thao tác và giữ nguyên nút Cắt vùng PDF -> Bảng.\n- Nâng cấp vẽ Tiếp tuyến đường tròn 1 chạm (dài đẹp, kéo dài 2 đầu tự do) & Đường thẳng 3 kiểu hiển thị (Có điểm / Ghi x, y 2 đầu sửa được nhãn / Không nhãn điểm).",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.505.0/DKTool_Setup_v1.0.505.0.msi"
 }
