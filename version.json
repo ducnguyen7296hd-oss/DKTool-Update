@@ -1,6 +1,6 @@
 {
-  "version": "1.0.510.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.510.0",
-  "release_notes": "- Xoay / kéo các loại thước (thước thẳng, ê-ke 45°/60°, thước đo góc, compa) mượt hơn hẳn, không còn giật lag trên máy cấu hình thấp: khi kéo chỉ vẽ lại thước, giữ nguyên nền trang đã vẽ sẵn.\n- Bao gồm các bản trước: icon Nạp tài liệu mới (v1.0.509.0), sửa lỗi dồn đáp án trắc nghiệm khi nạp đề .docx (v1.0.508.0), tự động quay 3D nhiều khối và giao diện tự co giãn theo DPI/màn hình (v1.0.507.0).",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.510.0/DKTool_Setup_v1.0.510.0.msi"
+  "version": "1.0.512.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.512.0",
+  "release_notes": "- Thiết kế lại khung Viết / Tẩy theo dạng 4 thẻ iOS gọn gàng, khoa học: nhóm Bút & Tẩy + 3 ngòi bút (Bút bi / Bút máy / Bút dạ) ngay 1 hàng, thanh trượt cỡ nét tách rõ nhãn không đè chữ kèm dãy 7 chấm chọn màu nhanh + chọn màu tùy ý, chế độ nét vẽ và trỏ chuột/phấn xếp ngang vừa khít 1 màn hình.\n- Chặn tự đổi mục mẫu Ex-Test khi lăn con xoay chuột (MouseWheel) trên các ô chọn trong khung Nạp tài liệu: con xoay chuột chỉ cuộn khung lên/xuống, chỉ khi click chọn mục mới hoạt động và biên dịch.\n- Bao gồm các bản trước: nút Trang danh sách mở rộng & tách riêng .docx/PDF theo từng trang (v1.0.511.0), xoay thước mượt (v1.0.510.0), icon Nạp tài liệu mới (v1.0.509.0).",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.512.0/DKTool_Setup_v1.0.512.0.msi"
 }
