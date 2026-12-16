@@ -1,6 +1,6 @@
 {
-  "version": "1.0.512.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.512.0",
-  "release_notes": "- Thiết kế lại khung Viết / Tẩy theo dạng 4 thẻ iOS gọn gàng, khoa học: nhóm Bút & Tẩy + 3 ngòi bút (Bút bi / Bút máy / Bút dạ) ngay 1 hàng, thanh trượt cỡ nét tách rõ nhãn không đè chữ kèm dãy 7 chấm chọn màu nhanh + chọn màu tùy ý, chế độ nét vẽ và trỏ chuột/phấn xếp ngang vừa khít 1 màn hình.\n- Chặn tự đổi mục mẫu Ex-Test khi lăn con xoay chuột (MouseWheel) trên các ô chọn trong khung Nạp tài liệu: con xoay chuột chỉ cuộn khung lên/xuống, chỉ khi click chọn mục mới hoạt động và biên dịch.\n- Bao gồm các bản trước: nút Trang danh sách mở rộng & tách riêng .docx/PDF theo từng trang (v1.0.511.0), xoay thước mượt (v1.0.510.0), icon Nạp tài liệu mới (v1.0.509.0).",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.512.0/DKTool_Setup_v1.0.512.0.msi"
+  "version": "1.0.513.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.513.0",
+  "release_notes": "- Nâng cấp toàn diện cơ chế nét bút LiveBoard: tích hợp bộ lọc chống rung thích ứng 2D One-Euro, đường cong Centripetal Cubic chống vọt góc nhọn, dựng nét liền khối cho Bút máy (-38° thanh đậm), Bút bi (vuốt đầu/đuôi + khử răng cưa viền mảnh), Bút dạ (-32° ngòi vát), Viên phấn 3 lớp và cache GraphicsPath O(1) siêu mượt.\n- Đưa nút Nạp tài liệu lên vị trí đầu tiên trên thanh công cụ bên trái (ngay dưới nút Chọn) để thao tác nhanh hơn.\n- Bao gồm các bản trước: khung Viết / Tẩy 4 thẻ iOS & chặn lăn chuột đổi mẫu Ex-Test (v1.0.512.0), nút Trang & tách riêng .docx/PDF theo trang (v1.0.511.0), xoay thước mượt (v1.0.510.0).",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.513.0/DKTool_Setup_v1.0.513.0.msi"
 }
