@@ -1,6 +1,6 @@
 {
-  "version": "1.0.508.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.508.0",
-  "release_notes": "- Sửa lỗi dồn đáp án trắc nghiệm khi nạp đề .docx: tự khôi phục đủ 4 phương án A-B-C-D khi file Word gốc bị thiếu 1 nhãn B hoặc C, giữ nguyên các phương án hợp lệ dạng \"$a$; $b$\".\n- Không còn mất nhãn đáp án khi đề có Track Changes hoặc khi công thức MathType nằm chung cụm chữ với Tab/nhãn phương án.\n- Bao gồm các nâng cấp v1.0.507.0: tự động quay 3D đồng thời nhiều khối và giao diện LiveBoard tự co giãn theo DPI/màn hình.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.508.0/DKTool_Setup_v1.0.508.0.msi"
+  "version": "1.0.510.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.510.0",
+  "release_notes": "- Xoay / kéo các loại thước (thước thẳng, ê-ke 45°/60°, thước đo góc, compa) mượt hơn hẳn, không còn giật lag trên máy cấu hình thấp: khi kéo chỉ vẽ lại thước, giữ nguyên nền trang đã vẽ sẵn.\n- Bao gồm các bản trước: icon Nạp tài liệu mới (v1.0.509.0), sửa lỗi dồn đáp án trắc nghiệm khi nạp đề .docx (v1.0.508.0), tự động quay 3D nhiều khối và giao diện tự co giãn theo DPI/màn hình (v1.0.507.0).",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.510.0/DKTool_Setup_v1.0.510.0.msi"
 }
