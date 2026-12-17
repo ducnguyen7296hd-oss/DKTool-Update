@@ -1,6 +1,6 @@
 {
   "version": "1.0.519.0",
   "title": "Bản cập nhật DKTool Pro v1.0.519.0",
-  "release_notes": "- Nâng cấp toàn diện giao diện và cơ chế hoạt động máy tính DK-580VN X / DK-880BTG chuẩn Casio ClassWiz thực tế: màn hình MENU 12 chế độ (4 cột × 2 hàng tự cuộn 1..9, A, B, C) với biểu tượng monochrome, dải chỉ thị LCD mờ, chọn trực tiếp bằng click chuột lên ô LCD hoặc phím tắt.\n- Hỗ trợ đầy đủ 12 chế độ: Tính toán (1), Số phức + OPTN Arg/Conjg/Re/Im (2), Cơ số N DEC/HEX/BIN/OCT (3), Ma trận 2×2/3×3 (4), Vectơ 2D/3D (5), Thống kê 1-Var (6), Phân phối xác suất (7), Bảng giá trị (8), Phương trình hệ 2~4 ẩn & đa thức bậc 2~4 kèm cực trị (9), Bất phương trình bậc 2~4 (A), Đúng/Sai TRUE/FALSE (B), Tỉ lệ thức (C); bỏ dòng máy tính Cơ bản.\n- Bao gồm các bản trước: Quay video bài giảng MP4 + âm thanh phạm vi bảng & bảng chọn 3 dòng máy tính (v1.0.518.0), căn giữa thanh dùng nhanh & tắt đèn rọi/laser lần 2 (v1.0.517.0).",
+  "release_notes": "- Nâng cấp máy tính DK-580VN X / DK-880BTG chuẩn Casio ClassWiz: MENU 12 chế độ (1..9, A, B, C), hỗ trợ đầy đủ Tính toán, Số phức, Cơ số N, Ma trận, Vectơ, Thống kê, Phân phối, Bảng giá trị, Phương trình/Hệ PT kèm cực trị, Bất PT bậc 2~4, Đúng/Sai và Tỉ lệ thức.\n- Tối ưu thao tác chọn trực tiếp trên LCD, phím tắt và giữ nguyên các tính năng quay video bài giảng, thanh dùng nhanh từ bản trước.",
   "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.519.0/DKTool_Setup_v1.0.519.0.msi"
 }
