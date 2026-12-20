@@ -1,6 +1,6 @@
 {
-  "version": "1.0.524.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.524.0",
-  "release_notes": "- Khắc phục lỗi chuyển sang các bộ font MathType khác (Calibri, Euclid, Text đứng) .\n- Giữ focus cửa sổ Word ngay sau khi hoàn tất Đồng bộ Font MathType.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.524.0/DKTool_Setup_v1.0.524.0.msi"
+  "version": "1.0.525.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.525.0",
+  "release_notes": "- Đổi tên nút trên Ribbon thành 'Đồng bộ Font Mathtype'.\n- Giữ nguyên các nâng cấp sửa lỗi chuyển 4 bộ font MathType, giữ focus cửa sổ Word, chống treo MT6.dll và sửa ký tự ♦/ngoặc công thức OCR.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.525.0/DKTool_Setup_v1.0.525.0.msi"
 }
