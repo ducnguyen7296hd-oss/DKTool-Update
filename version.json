@@ -1,6 +1,6 @@
 {
-  "version": "1.0.525.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.525.0",
-  "release_notes": "- Đổi tên nút trên Ribbon thành 'Đồng bộ Font Mathtype'.\n- Giữ nguyên các nâng cấp sửa lỗi chuyển 4 bộ font MathType, giữ focus cửa sổ Word, chống treo MT6.dll và sửa ký tự ♦/ngoặc công thức OCR.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.525.0/DKTool_Setup_v1.0.525.0.msi"
+  "version": "1.0.528.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.528.0",
+  "release_notes": "- Nâng cấp bảo mật bản quyền & dùng thử: chống chỉnh lùi giờ hệ thống (so giờ chuẩn Server + DPAPI), chặn giả key MD5 cũ/sửa hạn Registry, phát hiện reset dùng thử và gửi cảnh báo về Web Admin để khóa/mở từ xa.\n- Giữ nguyên nâng cấp khung Đăng ký QR 3 gói đáp ứng mọi cỡ màn hình & DPI.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.528.0/DKTool_Setup_v1.0.528.0.msi"
 }
