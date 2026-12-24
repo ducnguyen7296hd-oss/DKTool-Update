@@ -1,6 +1,6 @@
 {
-  "version": "1.0.541.0",
-  "title": "Bản cập nhật DKTool Pro v1.0.541.0",
-  "release_notes": "- Nâng cấp giao diện Tạo Đề Tương Tự Pro: gộp 1 khung đầu vào (dán nhiều ảnh Ctrl+V, kéo thả, chọn nhiều PDF/DOCX/ảnh).\n- Cố định Header & thanh nút bấm dưới đáy, tự co giãn theo màn hình nhỏ không che mất nút.\n- Hỗ trợ 2 chế độ dùng chung ô số lượng (tối đa 04), tự động phân bổ/xoay API Key theo số lượng đề và chèn nối tiếp vào Word không ngắt trang.",
-  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.541.0/DKTool_Setup_v1.0.541.0.msi"
+  "version": "1.0.545.0",
+  "title": "Bản cập nhật DKTool Pro v1.0.545.0",
+  "release_notes": "- Cải thiện hiệu năng, tối ưu giao diện và nâng cao độ ổn định hệ thống.",
+  "download_url": "https://github.com/ducnguyen7296hd-oss/DKTool-Update/releases/download/v1.0.545.0/DKTool_Setup_v1.0.545.0.msi"
 }
